@@ -1,0 +1,5 @@
+1.Connectors are mechanisms that facilitate interaction and communication between 
+different components or modules within a system.
+
+2.They separate the communication aspect from the computation done by components, 
+enabling flexibility and reducing component dependencies.
